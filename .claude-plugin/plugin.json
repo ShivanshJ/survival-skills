@@ -1,0 +1,22 @@
+{
+  "name": "survival-skills",
+  "description": "Reusable engineering skills for code UX, readability architecture, DRY discipline, code smell detection, OOD patterns, and KISS/YAGNI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ShivanshJ",
+    "url": "https://github.com/ShivanshJ"
+  },
+  "homepage": "https://github.com/ShivanshJ/survival-skills",
+  "repository": "https://github.com/ShivanshJ/survival-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "code-ux",
+    "code-design",
+    "readability",
+    "ood",
+    "dry",
+    "kiss",
+    "yagni"
+  ]
+}

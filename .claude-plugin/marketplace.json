@@ -1,0 +1,27 @@
+{
+  "name": "survival-skills",
+  "description": "Engineering skills for code UX, readability architecture, and disciplined software design.",
+  "owner": {
+    "name": "ShivanshJ",
+    "url": "https://github.com/ShivanshJ"
+  },
+  "plugins": [
+    {
+      "name": "survival-skills",
+      "source": "./",
+      "description": "Two complementary skills: code-ux (readability, top-down layout, folder IA) and code-design (DRY Iron Laws, code smells, IoC, OOD patterns, KISS/YAGNI).",
+      "homepage": "https://github.com/ShivanshJ/survival-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "code-ux",
+        "code-design",
+        "readability",
+        "ood",
+        "dry",
+        "kiss",
+        "yagni"
+      ]
+    }
+  ]
+}
