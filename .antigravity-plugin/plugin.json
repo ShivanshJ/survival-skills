@@ -1,5 +1,7 @@
 {
   "name": "survival-skills",
+  "version": "1.0.0",
+  "description": "Reusable engineering skills for code UX, readability architecture, DRY discipline, code smell detection, OOD patterns, and KISS/YAGNI.",
   "author": {
     "name": "ShivanshJ",
     "url": "https://github.com/ShivanshJ"
